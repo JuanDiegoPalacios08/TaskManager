@@ -1,0 +1,23 @@
+2026-06-19 13:53:56.254 [main] INFO  com.devsenior.service.TareaService - Buscando cita por id 1
+2026-06-19 13:53:56.261 [main] ERROR com.devsenior.Main - Tarea completada: La tarea ya fue completada.
+2026-06-19 13:53:57.742 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 14:45:56.143 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 14:45:56.147 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 14:45:56.148 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 14:47:49.043 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 14:47:49.049 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 14:47:49.049 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 14:47:49.049 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 14:50:42.477 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 14:50:42.481 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 14:50:42.481 [main] INFO  com.devsenior.service.TareaService - Buscando cita por id 1
+2026-06-19 15:02:28.051 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 15:02:28.059 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 15:02:28.059 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 15:05:18.987 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 15:09:52.840 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 15:09:52.843 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 15:09:52.844 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 15:23:31.139 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 15:23:31.143 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 15:23:31.143 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas

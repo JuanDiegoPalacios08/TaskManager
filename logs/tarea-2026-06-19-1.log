@@ -1,0 +1,10 @@
+2026-06-19 13:50:01.336 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 13:50:01.344 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 1
+2026-06-19 13:50:03.696 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 13:50:15.801 [main] INFO  com.devsenior.service.ValidacionService - Validando la descripcion de la tarea.
+2026-06-19 13:50:15.801 [main] INFO  com.devsenior.service.TareaService - Cita registrada con exito: 2
+2026-06-19 13:50:19.916 [main] INFO  com.devsenior.service.TareaService - Buscando cita por id 2
+2026-06-19 13:50:19.917 [main] INFO  com.devsenior.service.TareaService - Se completo la tarea 2
+2026-06-19 13:50:22.100 [main] INFO  com.devsenior.service.TareaService - Listando todas las tareas creadas
+2026-06-19 13:50:25.316 [main] INFO  com.devsenior.service.TareaService - Buscando cita por id 2
+2026-06-19 13:50:25.316 [main] ERROR com.devsenior.Main - Tarea completada: La tarea ya fue completada.
